@@ -1,130 +1,287 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Home</title>
-        <link rel="stylesheet" href="stylesheet.css">
-    </head>
-    <body>
-        <nav class="navbar">
-            <div class="nav-container">
-                <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#awards">Awards</a></li>
-                <li><a href="#hobbies">Hobbies</a></li>
-                </ul>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f7f6f1" />
+    <meta
+      name="description"
+      content="Ayush Raj Geddamuri’s engineering portfolio. Explore FTC robotics, mechanical design and interactive software projects."
+    />
+    <title>Ayush Raj Geddamuri — Engineering Portfolio</title>
+    <link rel="stylesheet" href="stylesheet.css" />
+    <script defer src="assets/linkage.js"></script>
+    <script defer src="portfolio.js"></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <nav class="wrap" aria-label="Main navigation">
+        <a class="brand" href="#top" aria-label="Ayush Geddamuri, home"
+          ><b aria-hidden="true">ag</b><span>Ayush Geddamuri</span></a
+        >
+        <div class="navlinks">
+          <a href="#projects">Work</a><a href="#about">About</a
+          ><a href="#awards">Recognition</a>
+        </div>
+        <a class="contact-btn" href="#contact">Get in touch</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="hero wrap">
+        <div class="intro">
+          <p class="eyebrow"><i></i> Engineering portfolio</p>
+          <h1>Ayush Raj<br />Geddamuri<span>.</span></h1>
+          <p class="lead">
+            I program competition robots, design mechanical linkages, and build
+            simulations to see how things move.
+          </p>
+          <div class="actions">
+            <a class="primary" href="#projects">Explore my work</a
+            ><a class="plain" href="https://github.com/AyushRG10"
+              >GitHub profile</a
+            >
+          </div>
+          <p class="location">
+            <span aria-hidden="true">⌖</span> Illinois, USA <em>/</em> Class of
+            2029
+          </p>
+        </div>
+        <figure class="viewer">
+          <div class="viewer-head">
+            <span><i></i> MODEL VIEWER</span
+            ><span>FreeCAD &nbsp;/&nbsp; 3D</span>
+          </div>
+          <div class="stage">
+            <canvas
+              id="arm"
+              tabindex="0"
+              aria-label="Exploded view of three mechanical arm components. Drag or use the left and right arrow keys to rotate."
+            ></canvas
+            ><span class="stage-tag">EXPLODED VIEW</span>
+            <div class="viewtools" hidden>
+              <button data-turn="-1" aria-label="Rotate model left">↶</button
+              ><button data-turn="1" aria-label="Rotate model right">↷</button>
             </div>
-        </nav>
-        <section class="hero">
-            <h1 id="title">Ayush Raj Geddamuri</h1>
-            <img src="pictureHome.png" alt="Picture of myself">
-        </section>
-        <section id="about">
-            <h2>About Me</h2>
-            <p>
-                Hello, my name is Ayush Raj Geddamuri and I am a highschool student at Adlai E. Stevenson High School. I am part of the class of '29 and I would like
-                to become a Mechanical or Mechatronics Engineer after that. I am truly interested in the world of engineering and robotics and dedicate great
-                amounts of my time to such topics. We will see how far I go in the near future. Please continue reading on.
-            </p>
-        </section>
-        <section id="projects">
-            <h2>My Projects</h2>
-            <div class="project-container">
-                <div class="projects" id="VecTurrAir">
-                    <h3>VecTurrAir</h3>
-                    <p>This is a FTC robot that is named after its use of Vectors in math, its turret, and its airsorting capabilities. It was created for the decode
-                        season of ftc (2025-2026). </p>
-                    <div class="tech-pill">
-                        Java
-                    </div>
-                </div>
-                <div class="projects" id="Sentinelv0">
-                    <h3>Project Sentinel</h3>
-                    <p>This is a personal AI agent that is currently being developed that has online and local models. It also has a centralized data storage system
-                        in that of Obsidian.</p>
-                    <div class="tech-pill">
-                        Python
-                    </div>
-                    <div class="tech-pill">
-                        AI
-                    </div>
-                </div>
-                <div class="projects" id="MAV-Pet">
-                    <h3>MAV-Pet</h3>
-                    <p>MAV-Pet is a virtual pet simulator that teaches financial responsibility that was created in order to fullfill the prompt for FBLA Intro to Programming
-                        of the 2025-2026 school year.</p>
-                    <div class="tech-pill">
-                        JavaScript
-                    </div>
-                    <div class="tech-pill">
-                        Tailwind/CSS
-                    </div>
-                    <div class="tech-pill">
-                        Finite State Machines
-                    </div>
-                </div>
-                <div class="projects" id="StellarLandingSimulator">
-                    <h3>Stellar Landing Simulator</h3>
-                    <p>This is a web-based project in which pthe user controls a space-ship which is trying to land on a specific landing pad. It has cool features such
-                        as radial gravity, ray-collision detection, and an interactive HUD.</p>
-                    <div class="tech-pill">
-                        JavaScript
-                    </div>
-                    <div class="tech-pill">
-                        Game Logic
-                    </div>
-                </div>
-                <div class="projects" id="Sentinel Slack">
-                    <h3>Sentinel - Slack Bot</h3>
-                    <p>Sentinel is also a name for a slack bot that I created that is hosted on HackClub's Nest. It runs 24/7 and has commands with API integration
-                        such as catfact, joke, and research which connects to a Gemini API key.</p>
-                    <div class="tech-pill">
-                        API
-                    </div>
-                    <div class="tech-pill">
-                        Server Hosting
-                    </div>
-                </div>
+          </div>
+          <figcaption>
+            <div>
+              <small>Mechanical design</small><strong>Arm linkage study</strong>
             </div>
-        </section>
-        <section id="awards">
-            <h2>Some of my Awards</h2>
-            <div class="award-container">
-                <div class="awards" id="FTC">
-                    <h3>First Tech Challenge</h3>
-                    <h4>Team #30686 Electrolights (Rookie Season)</h4>
-                    <ol>
-                        <li>Control Award Runner Up - Illinois State Championship</li>
-                        <li>Innovate Award Winner - Michiana Premiere Event</li>
-                        <li>Water Tower Award Runner Up - Chicago Robotics Invitational</li>
-                    </ol>
-                </div>
-                <div class="awards" id="FBLA">
-                    <h3>Future Business Leaders of America</h3>
-                    <h4>Intro to Programming</h4>
-                    <ol>
-                        <li>2nd Place - Illinois Northern Area</li>
-                        <li>1st Place - Illinois State Conference</li>
-                    </ol>
-                </div>
+            <span class="drag">Drag to rotate</span>
+          </figcaption>
+        </figure>
+      </section>
+      <section class="work section" id="projects">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow"><i></i> Project index</p>
+              <h2>Selected work<span>.</span></h2>
             </div>
-        </section>
-        <section id="hobbies">
-            <h2>What I do for fun</h2>
-            <p>I have plenty of random hobbies I take part in. Most of them tie in with my aspirations of engineering.</p>
-            <ul>
-                <li>Chess - Started when I was twelve. Tried to attend competitions and did alright</li>
-                <li>Programming - Enjoy it a lot and I feel at home doing it</li>
-                <li>Biking - Truly enjoy going for long bike rides with my dad</li>
-                <li>Playing random sports with my friends - My friends hangout at the park playing basketball</li>
-                <li>Playing Video Games - Built my own PC, so I can get more FPS in games while playing with my friends</li>
-            </ul>
-        </section>
-        <footer>
-            <p>&copy; 2026 Ayush Raj Geddamuri. All rights reserved</p>
-            <a href="https://www.ageddamuri@gmail.com">Contact through Email</a>
-        </footer>
-    </body>
+            <div
+              class="filters"
+              aria-label="Filter projects"
+              role="group"
+              hidden
+            >
+              <button aria-pressed="true" data-filter="All">All</button
+              ><button aria-pressed="false" data-filter="Robotics">
+                Robotics</button
+              ><button aria-pressed="false" data-filter="Software">
+                Software
+              </button>
+            </div>
+          </div>
+          <div class="projects">
+            <article data-category="Robotics">
+              <div class="art route">
+                <canvas
+                  id="route"
+                  aria-label="Field diagram of the robot's autonomous path"
+                ></canvas
+                ><span>Autonomous path</span>
+              </div>
+              <div class="cardbody">
+                <p class="meta">Robotics &nbsp;/&nbsp; FTC</p>
+                <h3>VecTurrAir</h3>
+                <p>
+                  As a programmer and driver for Electrolights #30686, I worked
+                  on the robot we took to the Illinois State Championship.
+                </p>
+                <details>
+                  <summary>Project notes</summary>
+                  <p>
+                    Our DECODE robot combined a turret and air sorting. Our Java
+                    software used encoder feedback for motor control and
+                    AprilTags to estimate position on the field.
+                  </p>
+                  <a href="https://github.com/AxeLotlol/Electrolights-VectAir"
+                    >Team code on GitHub</a
+                  >
+                </details>
+              </div>
+            </article>
+            <article data-category="Software">
+              <div class="art lunar">
+                <canvas
+                  id="lunar"
+                  aria-label="Illustrative three-dimensional crater terrain inspired by the landing simulator"
+                ></canvas
+                ><span>Terrain study</span
+                ><button id="orbit" hidden>Rotate terrain</button>
+              </div>
+              <div class="cardbody">
+                <p class="meta">Simulation &nbsp;/&nbsp; JavaScript</p>
+                <h3>Stellar Landing Simulator</h3>
+                <p>
+                  I built a 2D lunar lander with radial gravity, procedural
+                  terrain, and a flight display that tracks speed, altitude, and
+                  pitch.
+                </p>
+                <details>
+                  <summary>Project notes</summary>
+                  <p>
+                    Gravity pulls toward the moon’s center as the craft moves.
+                    Ray intersections between the landing gear and the terrain
+                    determine where it touches down.
+                  </p>
+                  <a
+                    href="https://github.com/AyushRG10/Stellar-Landing-Simulator"
+                    >Simulator source</a
+                  >
+                </details>
+              </div>
+            </article>
+            <article data-category="Software">
+              <div class="art pet">
+                <div class="pet-state">
+                  <span>STATE MACHINE</span><b>Play</b
+                  ><span class="connector"></span><b>Rest</b>
+                </div>
+              </div>
+              <div class="cardbody">
+                <p class="meta">Software &nbsp;/&nbsp; FBLA</p>
+                <h3>MAV-Pet</h3>
+                <p>
+                  My teammates and I built a 3D virtual pet that teaches
+                  budgeting. Caring for the pet means deciding what to spend and
+                  what to save.
+                </p>
+                <details>
+                  <summary>Project notes</summary>
+                  <p>
+                    A finite state machine controls the pet’s needs and
+                    emotions. Players explore four rooms, earn interest on
+                    savings, and invest in education. Our team placed first in
+                    Illinois in Introduction to Programming.
+                  </p>
+                  <a href="https://github.com/MAV-FBLA/Virtual-Pet-2.0"
+                    >Team project source</a
+                  >
+                </details>
+              </div>
+            </article>
+          </div>
+          <div class="other-work" data-category="Software">
+            <h3>Other software projects</h3>
+            <details>
+              <summary>Sentinel desktop assistant</summary>
+              <p>
+                I’m exploring how a desktop assistant can switch between cloud
+                and local models. In the Python prototype, an Ollama client
+                sends prompts to a local model and reads its responses.
+              </p>
+            </details>
+            <details>
+              <summary>Sentinel Slack bot</summary>
+              <p>
+                I built a separate Slack bot with commands for research, jokes,
+                and cat facts. I used the project to practice connecting
+                external APIs and hosting a service on Hack Club’s Nest.
+              </p>
+            </details>
+          </div>
+          <p class="sr" id="count" aria-live="polite"></p>
+        </div>
+      </section>
+      <section class="wrap about section" id="about">
+        <div>
+          <p class="eyebrow"><i></i> Background</p>
+          <h2>About me<span>.</span></h2>
+          <img
+            src="pictureHome.png"
+            width="94"
+            height="110"
+            alt="Ayush Raj Geddamuri"
+            loading="lazy"
+          />
+        </div>
+        <div>
+          <p class="about-lead">
+            I’m a student at Adlai E. Stevenson High School with an interest in
+            mechanical and mechatronics engineering.
+          </p>
+          <p>
+            Driving the robot I helped program gave me two ways to understand
+            the same machine. I could look at how it handled on the field, then
+            go back to the sensors and motor controls behind that movement.
+          </p>
+          <p>
+            In CAD, I’ve been exploring how a printable arm could hold its
+            position with a mechanical lock. Away from the workbench, I like
+            chess, building PCs, and long bike rides with my dad.
+          </p>
+          <div class="skills">
+            <span>OnBot Java</span><span>FreeCAD</span
+            ><span>Autodesk Inventor</span><span>Python</span
+            ><span>JavaScript</span>
+          </div>
+        </div>
+      </section>
+      <section class="recognition section" id="awards">
+        <div class="wrap">
+          <p class="eyebrow"><i></i> Competition results</p>
+          <h2>Recognition<span>.</span></h2>
+          <div class="results">
+            <div>
+              <small>FBLA · 2025–26</small>
+              <h3>Introduction to Programming</h3>
+              <ul>
+                <li><b>1st place</b>Illinois State Conference</li>
+                <li><b>2nd place</b>Illinois Northern Area</li>
+              </ul>
+            </div>
+            <div>
+              <small>FTC · 2025–26</small>
+              <h3>Team Electrolights</h3>
+              <ul>
+                <li><b>Innovate Award</b>Michiana Premier Event</li>
+                <li>
+                  <b>Control Award runner-up</b>Illinois State Championship
+                </li>
+                <li>
+                  <b>Water Tower Award runner-up</b>Chicago Robotics
+                  Invitational
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="contact" class="wrap section contact">
+        <div>
+          <p class="eyebrow"><i></i> Contact</p>
+          <h2>Get in touch<span>.</span></h2>
+          <p>I’d love to hear about hands-on engineering opportunities.</p>
+        </div>
+        <a class="primary" href="mailto:ageddamuri@gmail.com"
+          >ageddamuri@gmail.com</a
+        >
+      </section>
+    </main>
+    <footer class="wrap">
+      <span>© 2026 Ayush Raj Geddamuri</span><a href="#top">Back to top</a>
+    </footer>
+  </body>
 </html>

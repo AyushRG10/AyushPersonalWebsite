@@ -1,20 +1,22 @@
-# AyushPersonalWebsite
-My Personal website showcasing all about me including my projects, awards, hobbies, and other info.
+# Ayush Raj Geddamuri’s portfolio
 
-Website Url: https://ayushrg10.github.io/AyushPersonalWebsite/
+A single-page engineering portfolio built with HTML, CSS, and JavaScript. The model viewer uses meshes exported from three original FreeCAD parts. The FTC diagram plots selected redNear waypoints, and the interactive lunar terrain illustrates the theme of the separate 2D simulator.
 
-## Features
-* **About:** Includes basic information about me including some of my goals.
-* **Projects:** Listed a lot of projects I have taken apart of and their tech-stack
-* **Awards:** Splits my primary awards into two categories
-* **Hobbies:** A quick list of things that interest me that I do for fun
+## Preview
 
-## To Run Locally
-To run this lcoally, you can easily download this code and open this folder in the terminal. 
-Then you can use a simple python3 -m http:server #### with any port number to use localhost:#### to run this code.
+Open `index.html` directly, or serve the repository from a terminal:
 
-## How it Works
-We use a simple html file as well as flex-boxes for a lot of the code. We use another simple CSS stylesheet to link the elements to their specified styles.
+```sh
+python3 -m http.server 8000
+```
 
-## Credits
-I do not have many open source attributions, but I have to mention that I used Google's Search AI for quick html and css questions, but that is all.
+Visit `http://localhost:8000`. There are no dependencies or build steps.
+
+## Project structure
+
+- `index.html` contains the portfolio copy, links, and project notes.
+- `stylesheet.css` defines the responsive page layout.
+- `portfolio.js` draws the project visuals and handles filtering and rotation.
+- `assets/linkage.js` contains the exported mesh data.
+
+The existing GitHub Pages address is https://ayushrg10.github.io/AyushPersonalWebsite/.
